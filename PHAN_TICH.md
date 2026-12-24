@@ -3,10 +3,10 @@
 ## 1. Chạy tay find_route(routes, "TD-11"), giới hạn 5 vòng
 
 | Vòng | lo | hi | mid | routes[mid] | Quyết định | Độ dài đoạn |
-|---|---:|---:|---:|---|---|---|
-| 1 | 0 | 5 | 2 | Q1-07 | Q1-07 < TD-11 --> lo = mid + 1 = 3 | 6 |
-| 2 | 3 | 5 | 4 | TD-05 | TD-05 < TD-11 --> lo = mid + 1 = 5 | 3 |
-| 3 | 5 | 5 | 5 | TD-11 | Tìm thấy --> return 5 | 1 | 
+|---|---:|---:|---|---|---|---|
+| 1 | 0 | 5 | 2 | Q1-07 | Q1-07 < TD-11 -> lo = mid + 1 = 3 | 6 |
+| 2 | 3 | 5 | 4 | TD-05 | TD-05 < TD-11 -> lo = mid + 1 = 5 | 3 |
+| 3 | 5 | 5 | 5 | TD-11 | Tìm thấy -> return 5 | 1 | 
 
 ## 2. Câu hỏi soát lỗi trả lời "không"
 
